@@ -68,30 +68,30 @@ const Projects = () => {
     <section 
       id="projects" 
       ref={sectionRef}
-      className="min-h-screen bg-projects-bg flex items-center justify-center py-20"
+      className="min-h-screen bg-projects-bg flex items-center justify-center py-12 md:py-20 px-4 md:px-8"
     >
-      <div className={`max-w-6xl mx-auto px-8 ${isVisible ? 'zoom-in' : 'opacity-0'}`}>
+      <div className={`max-w-6xl mx-auto ${isVisible ? 'zoom-in' : 'opacity-0'}`}>
         {/* Bold Section Title */}
-        <div className="text-center mb-20">
-          <h2 className="text-6xl md:text-8xl font-black text-white tracking-wider uppercase">
+        <div className="text-center mb-12 md:mb-20">
+          <h2 className="text-4xl md:text-6xl lg:text-8xl font-black text-white tracking-wider uppercase">
             Projects
           </h2>
         </div>
         
         {/* Projects List */}
-        <div className="space-y-16">
+        <div className="space-y-12 md:space-y-16">
           {projects.map((project, index) => (
             <div 
               key={project.title}
-              className="group border-b border-white/10 pb-16 last:border-b-0 last:pb-0"
+              className="group border-b border-white/10 pb-12 md:pb-16 last:border-b-0 last:pb-0"
               style={{ 
                 animationDelay: `${index * 0.2}s` 
               }}
             >
               {/* Project Header */}
-              <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
-                <div className="flex items-baseline space-x-6 mb-4 md:mb-0">
-                  <h3 className="text-2xl md:text-3xl font-bold text-white group-hover:tracking-wider transition-all duration-500">
+              <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4 md:mb-6">
+                <div className="flex flex-col sm:flex-row sm:items-baseline space-y-2 sm:space-y-0 sm:space-x-6 mb-4 md:mb-0">
+                  <h3 className="text-xl md:text-2xl lg:text-3xl font-bold text-white group-hover:tracking-wider transition-all duration-500">
                     {project.title}
                   </h3>
                   <span className="text-white/40 text-sm font-light tracking-widest">
@@ -120,17 +120,17 @@ const Projects = () => {
               </div>
 
               {/* Project Content */}
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
                 {/* Description */}
                 <div className="md:col-span-2">
-                  <p className="text-white/80 text-lg font-light leading-relaxed mb-6">
+                  <p className="text-white/80 text-base md:text-lg font-light leading-relaxed mb-4 md:mb-6">
                     {project.description}
                   </p>
                   
                   {/* Technologies */}
                   <div className="space-y-2">
                     <h4 className="text-white/60 text-sm uppercase tracking-widest">Technologies</h4>
-                    <div className="flex flex-wrap gap-3">
+                    <div className="flex flex-wrap gap-2 md:gap-3">
                       {project.technologies.map((tech) => (
                         <span 
                           key={tech}
@@ -160,13 +160,13 @@ const Projects = () => {
         </div>
 
         {/* Contact CTA */}
-        <div className="text-center mt-20 pt-16 border-t border-white/10">
-          <p className="text-white/60 text-lg font-light mb-8 tracking-wide">
+        <div className="text-center mt-12 md:mt-20 pt-12 md:pt-16 border-t border-white/10">
+          <p className="text-white/60 text-base md:text-lg font-light mb-6 md:mb-8 tracking-wide px-4">
             Have a project in mind?
           </p>
           <button 
             onClick={handleLetsTalk}
-            className="text-white text-xl font-light tracking-widest uppercase hover:tracking-[0.5em] transition-all duration-700 border-b border-white/30 hover:border-white pb-2"
+            className="text-white text-lg md:text-xl font-light tracking-widest uppercase hover:tracking-[0.5em] transition-all duration-700 border-b border-white/30 hover:border-white pb-2"
           >
             Let's Talk
           </button>

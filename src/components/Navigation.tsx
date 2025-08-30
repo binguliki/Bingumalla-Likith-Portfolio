@@ -50,15 +50,15 @@ const Navigation = () => {
   }, []);
 
   return (
-    <nav className={`fixed top-8 right-8 z-50 transition-all duration-500 ${
+    <nav className={`fixed z-50 transition-all duration-500 ${
       isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-2 pointer-events-none'
-    }`}>
+    } top-8 left-1/2 transform -translate-x-1/2 md:left-auto md:right-8 md:transform-none`}>
       <div className="bg-white/5 backdrop-blur-sm px-6 py-3 rounded-full border border-white/20">
-        <ul className="flex space-x-6">
+        <ul className="flex space-x-4 md:space-x-6">
           <li>
             <button 
               onClick={() => scrollToSection('about')}
-              className={`nav-item ${activeSection === 'about' ? 'nav-item-active' : ''}`}
+              className={`nav-item text-sm md:text-base ${activeSection === 'about' ? 'nav-item-active' : ''}`}
             >
               About
             </button>
@@ -66,7 +66,7 @@ const Navigation = () => {
           <li>
             <button 
               onClick={() => scrollToSection('skills')}
-              className={`nav-item ${activeSection === 'skills' ? 'nav-item-active' : ''}`}
+              className={`nav-item text-sm md:text-base ${activeSection === 'skills' ? 'nav-item-active' : ''}`}
             >
               Skills
             </button>
@@ -74,7 +74,7 @@ const Navigation = () => {
           <li>
             <button 
               onClick={() => scrollToSection('experience')}
-              className={`nav-item ${activeSection === 'experience' ? 'nav-item-active' : ''}`}
+              className={`nav-item text-sm md:text-base ${activeSection === 'experience' ? 'nav-item-active' : ''}`}
             >
               Experience
             </button>
@@ -82,7 +82,7 @@ const Navigation = () => {
           <li>
             <button 
               onClick={() => scrollToSection('projects')}
-              className={`nav-item ${activeSection === 'projects' ? 'nav-item-active' : ''}`}
+              className={`nav-item text-sm md:text-base ${activeSection === 'projects' ? 'nav-item-active' : ''}`}
             >
               Projects
             </button>

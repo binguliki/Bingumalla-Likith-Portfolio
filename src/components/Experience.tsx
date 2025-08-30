@@ -40,30 +40,30 @@ const Experience = () => {
     <section 
       id="experience" 
       ref={sectionRef}
-      className="min-h-screen bg-experience-bg flex items-center justify-center py-20"
+      className="min-h-screen bg-experience-bg flex items-center justify-center py-12 md:py-20 px-4 md:px-8"
     >
-      <div className={`max-w-6xl mx-auto px-8 ${isVisible ? 'fade-in' : 'opacity-0'}`}>
+      <div className={`max-w-6xl mx-auto ${isVisible ? 'fade-in' : 'opacity-0'}`}>
         {/* Bold Section Title */}
-        <div className="text-center mb-20">
-          <h2 className="text-6xl md:text-8xl font-black text-white tracking-wider uppercase">
+        <div className="text-center mb-12 md:mb-20">
+          <h2 className="text-4xl md:text-6xl lg:text-8xl font-black text-white tracking-wider uppercase">
             Experience
           </h2>
         </div>
         
         {/* Experience List */}
-        <div className="space-y-16">
+        <div className="space-y-12 md:space-y-16">
           {experiences.map((experience, index) => (
             <div 
               key={experience.company}
-              className="group border-b border-white/10 pb-16 last:border-b-0 last:pb-0"
+              className="group border-b border-white/10 pb-12 md:pb-16 last:border-b-0 last:pb-0"
               style={{ 
                 animationDelay: `${index * 0.2}s` 
               }}
             >
               {/* Company Header */}
-              <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-6">
-                <div className="flex items-baseline space-x-6 mb-4 md:mb-0">
-                  <h3 className="text-2xl md:text-3xl font-bold text-white group-hover:tracking-wider transition-all duration-500">
+              <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4 md:mb-6">
+                <div className="flex flex-col sm:flex-row sm:items-baseline space-y-2 sm:space-y-0 sm:space-x-6 mb-4 md:mb-0">
+                  <h3 className="text-xl md:text-2xl lg:text-3xl font-bold text-white group-hover:tracking-wider transition-all duration-500">
                     {experience.company}
                   </h3>
                   <span className="text-white/40 text-sm font-light tracking-widest">
@@ -79,25 +79,25 @@ const Experience = () => {
               </div>
 
               {/* Role */}
-              <div className="mb-6">
-                <h4 className="text-white/90 text-xl font-semibold tracking-wide">
+              <div className="mb-4 md:mb-6">
+                <h4 className="text-white/90 text-lg md:text-xl font-semibold tracking-wide">
                   {experience.role}
                 </h4>
               </div>
 
               {/* Description */}
-              <div className="mb-6">
-                <p className="text-white/80 text-lg font-light leading-relaxed">
+              <div className="mb-4 md:mb-6">
+                <p className="text-white/80 text-base md:text-lg font-light leading-relaxed">
                   {experience.description}
                 </p>
               </div>
 
               {/* Achievements */}
-              <div className="mb-6">
+              <div className="mb-4 md:mb-6">
                 <h5 className="text-white/70 text-sm uppercase tracking-widest mb-3">Key Achievements</h5>
                 <ul className="space-y-2">
                   {experience.achievements.map((achievement, idx) => (
-                    <li key={idx} className="text-white/80 font-light flex items-start">
+                    <li key={idx} className="text-white/80 font-light text-sm md:text-base flex items-start">
                       <span className="text-white/50 mr-2">•</span>
                       {achievement}
                     </li>
@@ -108,7 +108,7 @@ const Experience = () => {
               {/* Technologies */}
               <div className="space-y-2">
                 <h5 className="text-white/60 text-sm uppercase tracking-widest">Technologies Used</h5>
-                <div className="flex flex-wrap gap-3">
+                <div className="flex flex-wrap gap-2 md:gap-3">
                   {experience.technologies.map((tech) => (
                     <span 
                       key={tech}

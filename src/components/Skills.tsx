@@ -44,35 +44,35 @@ const Skills = () => {
     <section 
       id="skills" 
       ref={sectionRef}
-      className="min-h-screen bg-skills-bg flex items-center justify-center py-20"
+      className="min-h-screen bg-skills-bg flex items-center justify-center py-12 md:py-20 px-4 md:px-8"
     >
-      <div className={`max-w-6xl mx-auto px-8 ${isVisible ? 'slide-up' : 'opacity-0'}`}>
+      <div className={`max-w-6xl mx-auto ${isVisible ? 'slide-up' : 'opacity-0'}`}>
         {/* Bold Section Title */}
-        <div className="text-center mb-20">
-          <h2 className="text-6xl md:text-8xl font-black text-white tracking-wider uppercase">
+        <div className="text-center mb-12 md:mb-20">
+          <h2 className="text-4xl md:text-6xl lg:text-8xl font-black text-white tracking-wider uppercase">
             Skills
           </h2>
         </div>
         
         {/* Skills Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
           {skillCategories.map((category, categoryIndex) => (
             <div 
               key={category.category}
-              className="space-y-6"
+              className="space-y-4 md:space-y-6"
               style={{ 
                 animationDelay: `${categoryIndex * 0.2}s` 
               }}
             >
               {/* Category Header */}
-              <div className="border-b border-white/20 pb-4">
-                <h3 className="text-white text-xl font-bold tracking-widest uppercase">
+              <div className="border-b border-white/20 pb-3 md:pb-4">
+                <h3 className="text-white text-lg md:text-xl font-bold tracking-widest uppercase">
                   {category.category}
                 </h3>
               </div>
               
               {/* Skills List */}
-              <div className="space-y-3">
+              <div className="space-y-2 md:space-y-3">
                 {category.skills.map((skill, skillIndex) => (
                   <div 
                     key={skill}
@@ -81,7 +81,7 @@ const Skills = () => {
                       animationDelay: `${(categoryIndex * 0.2) + (skillIndex * 0.1)}s` 
                     }}
                   >
-                    <div className="text-white/80 font-light text-lg group-hover:text-white transition-colors duration-300 group-hover:tracking-wider">
+                    <div className="text-white/80 font-light text-base md:text-lg group-hover:text-white transition-colors duration-300 group-hover:tracking-wider">
                       {skill}
                     </div>
                   </div>
@@ -90,7 +90,6 @@ const Skills = () => {
             </div>
           ))}
         </div>
-
       </div>
     </section>
   );
