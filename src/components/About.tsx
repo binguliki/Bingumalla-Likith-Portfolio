@@ -35,38 +35,13 @@ const About = () => {
           </h2>
         </div>
         
-        {/* Content Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-          {/* Left Column - Statement */}
-          <div className="space-y-8">
-            <p className="text-white text-lg md:text-xl leading-relaxed font-light">
-              Crafting digital experiences through code. 
-            </p>
-            <p className="text-white text-lg md:text-xl leading-relaxed font-light">
-              Building tomorrow's solutions today.
-            </p>
-            <p className="text-white text-lg md:text-xl leading-relaxed font-light">
-              Where creativity meets technology.
-            </p>
-          </div>
-
-          {/* Right Column - Details */}
-          <div className="space-y-6">
-            <div className="border-l-4 border-white pl-6">
-              <h3 className="text-white text-sm uppercase tracking-widest font-bold mb-2">Focus</h3>
-              <p className="text-white/80 font-light">Full-stack development, UI/UX design, and emerging technologies</p>
-            </div>
-            
-            <div className="border-l-4 border-white pl-6">
-              <h3 className="text-white text-sm uppercase tracking-widest font-bold mb-2">Approach</h3>
-              <p className="text-white/80 font-light">Clean code, modern design, and user-centered thinking</p>
-            </div>
-            
-            <div className="border-l-4 border-white pl-6">
-              <h3 className="text-white text-sm uppercase tracking-widest font-bold mb-2">Goal</h3>
-              <p className="text-white/80 font-light">Creating meaningful digital experiences that matter</p>
-            </div>
-          </div>
+        {/* Content */}
+        <div className="max-w-3xl mx-auto text-center">
+          <p className="text-white text-xl md:text-2xl leading-relaxed font-light">
+            I am a student and an engineer who loves to build things, especially building them from scratch. 
+            I have a passion for solving real-world problems through code, and coding has become a daily core for me. 
+            There's something incredibly satisfying about starting with nothing and creating something meaningful that can make a difference.
+          </p>
         </div>
       </div>
     </section>

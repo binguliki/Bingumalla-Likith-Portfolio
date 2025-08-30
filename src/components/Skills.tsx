@@ -6,20 +6,20 @@ const Skills = () => {
 
   const skillCategories = [
     {
-      category: "Frontend",
-      skills: ["React", "TypeScript", "Next.js", "Tailwind CSS"]
+      category: "Programming",
+      skills: ["Python", "C++", "JavaScript", "Java", "SQL"]
     },
     {
-      category: "Backend", 
-      skills: ["Node.js", "Python", "PostgreSQL", "MongoDB"]
+      category: "AI/ML", 
+      skills: ["TensorFlow", "LangChain", "OpenCV", "Scikit-learn"]
     },
     {
-      category: "Tools",
-      skills: ["Git", "Docker", "AWS", "Figma"]
+      category: "Web Development",
+      skills: ["React", "Flask", "FastAPI", "TailwindCSS"]
     },
     {
-      category: "Learning",
-      skills: ["Machine Learning", "Web3", "Mobile Dev", "DevOps"]
+      category: "Dev Tools",
+      skills: ["Git", "Docker", "AWS", "PostgreSQL"]
     }
   ];
 
@@ -91,12 +91,6 @@ const Skills = () => {
           ))}
         </div>
 
-        {/* Bottom Statement */}
-        <div className="text-center mt-20">
-          <p className="text-white/60 text-lg font-light tracking-wide max-w-2xl mx-auto">
-            Always learning. Always building. Always pushing boundaries.
-          </p>
-        </div>
       </div>
     </section>
   );

@@ -6,26 +6,41 @@ const Projects = () => {
 
   const projects = [
     {
-      title: 'E-Commerce Platform',
-      year: '2024',
-      description: 'Full-stack application with modern UI and seamless user experience.',
-      technologies: ['React', 'Node.js', 'MongoDB'],
-      status: 'Live',
+      title: 'IntelliLearn: AI-powered Classroom Assistant',
+      year: '2025',
+      description: 'Developed using multimodal LLMs, OpenVINO-optimized inference, and LangChain tool calling. Deployed on AWS with personalized explanations, note generation, and assessments.',
+      technologies: ['Python', 'LangChain', 'OpenVINO', 'AWS', 'LLMs'],
+      status: 'Completed',
+      role: 'Intel Unnati Program Intern',
+      link: 'https://github.com/binguliki/IntelliLearn'
     },
     {
-      title: 'AI Analytics Dashboard',
+      title: 'LSTM Neural Network from Scratch',
       year: '2024',
-      description: 'Machine learning powered business intelligence platform.',
-      technologies: ['Python', 'TensorFlow', 'React'],
-      status: 'Development',
+      description: 'Implemented LSTM architecture from ground up in C++, achieving 85% accuracy on US baby names dataset. Optimized memory management and visualized hidden state dynamics.',
+      technologies: ['C++', 'Matplotlib', 'CMake', 'Neural Networks'],
+      status: 'Completed',
+      role: 'Academic Project',
+      link: 'https://github.com/binguliki/LSTM-Scratch-Implementation'
     },
     {
-      title: 'Mobile Fitness App',
+      title: 'Museum Chatbot - Smart India Hackathon',
       year: '2024',
-      description: 'Cross-platform fitness tracking with social features.',
-      technologies: ['React Native', 'Firebase'],
-      status: 'Planning',
+      description: 'Built intelligent museum chatbot using LangChain with RAG for real-time knowledge responses, reducing ticketing workflow time by 40%. Integrated RazorPay and deployed on AWS.',
+      technologies: ['LangChain', 'Python', 'RAG', 'AWS', 'RazorPay'],
+      status: 'Completed',
+      role: 'Hackathon Project',
+      link: 'https://github.com/binguliki/SIH24-Museum-Chatbot'
     },
+    {
+      title: 'Face Recognition System',
+      year: '2024',
+      description: 'Developed end-to-end face recognition system achieving 90% accuracy with optimized FaceNet architecture. Built REST API using Flask and implemented real-time recognition.',
+      technologies: ['OpenCV', 'Python', 'Flask', 'TensorFlow', 'FaceNet'],
+      status: 'Completed',
+      role: 'Academic Project',
+      link: 'https://github.com/binguliki/Face-Recognition'
+    }
   ];
 
   useEffect(() => {
@@ -44,6 +59,10 @@ const Projects = () => {
 
     return () => observer.disconnect();
   }, []);
+
+  const handleLetsTalk = () => {
+    window.open('https://www.linkedin.com/in/bingumalla-likith', '_blank');
+  };
 
   return (
     <section 
@@ -82,7 +101,7 @@ const Projects = () => {
                 
                 <div className="flex items-center space-x-4">
                   <span className={`px-3 py-1 text-xs font-medium tracking-widest uppercase ${
-                    project.status === 'Live' 
+                    project.status === 'Completed' 
                       ? 'text-white bg-white/10 border border-white/20' 
                       : project.status === 'Development'
                       ? 'text-white bg-white/5 border border-white/10'
@@ -91,6 +110,13 @@ const Projects = () => {
                     {project.status}
                   </span>
                 </div>
+              </div>
+
+              {/* Project Role */}
+              <div className="mb-4">
+                <span className="text-white/60 text-sm font-medium tracking-widest uppercase">
+                  {project.role}
+                </span>
               </div>
 
               {/* Project Content */}
@@ -118,10 +144,15 @@ const Projects = () => {
                 </div>
 
                 {/* Action */}
-                <div className="flex items-end justify-start md:justify-end">
-                  <button className="text-white/60 hover:text-white text-sm uppercase tracking-widest font-light border-b border-transparent hover:border-white/30 transition-all duration-500">
+                <div className="flex items-end justify-start md:justify-end space-y-4 flex-col">
+                  <a 
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-white/60 hover:text-white text-sm uppercase tracking-widest font-light border-b border-transparent hover:border-white/30 transition-all duration-500"
+                  >
                     View Project →
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>
@@ -133,7 +164,10 @@ const Projects = () => {
           <p className="text-white/60 text-lg font-light mb-8 tracking-wide">
             Have a project in mind?
           </p>
-          <button className="text-white text-xl font-light tracking-widest uppercase hover:tracking-[0.5em] transition-all duration-700 border-b border-white/30 hover:border-white pb-2">
+          <button 
+            onClick={handleLetsTalk}
+            className="text-white text-xl font-light tracking-widest uppercase hover:tracking-[0.5em] transition-all duration-700 border-b border-white/30 hover:border-white pb-2"
+          >
             Let's Talk
           </button>
         </div>
